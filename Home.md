@@ -1,6 +1,6 @@
 Перевод с сайта https://attack.mitre.org/
 
-# 1 Разведка (Reconnaissance)
+# 1 Разведка (Reconnaissance) https://github.com/MCNazarov/IS/wiki/1_%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D0%B4%D0%BA%D0%B0
 # 2 Исследование рессурсов (Resource Development)
 # 3 Первоночальны доступ (Initial Access)
 # 4 Выполнение (Execution)
