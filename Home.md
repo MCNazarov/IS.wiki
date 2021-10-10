@@ -12,6 +12,6 @@ https://github.com/MCNazarov/IS/wiki/1_%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D0%B4%D0%B
 # 9 Обнарудение (Discovery)
 # 10 Боковое перемещение (Lateral Movement)*
 # 11 Коллекция (Collection)
-# 12 Комнды и контроль (Command and Control)*
+# 12 Команды и контроль (Command and Control)*
 # 13 Эксфильтрация (Exfiltration)
 # 14 Влияние (Impact)
